@@ -1,9 +1,11 @@
 # ⚡ KiloWatch: Sistema IoT de Telemetria Elétrica
-
+> **Gráfico Recebendo Informações**
 ![Capa do Projeto](./kilowatch/public/grafico.png)
+   
+
+> **Autor:** Gustavo Matos Costa (Graduando em Administração de Empresas - UECE | Técnico em Eletrotécnica)
 
 > **Projeto Final - EmbarcaTech**
-> **Autor:** Gustavo Matos Costa (Graduando em Administração de Empresas - UECE | Técnico em Eletrotécnica)
 
 O **KiloWatch** é uma Prova de Conceito (PoC) de um medidor de energia inteligente. Ele processa simulações de anomalias elétricas na borda e exibe o consumo e os custos operacionais em tempo real por meio de um servidor conectado. Todo o hardware é validado e operado fisicamente na plataforma **BitDogLab** (Raspberry Pi Pico W).
 
@@ -73,9 +75,15 @@ Caso deseje rodar a interface de telemetria localmente em vez de usar a versão 
 6. Aperte o botão B para desligar o buzzer.
 7. No display ao apertar o botão A, o display vai mudar e mostrar o IP, ao qual ela estaria tentando se conectar. Caso queira conectá-la localmente.
 
+> **Placa Desconectada**
 ![Placa desconectada](./kilowatch/public/desconectada.jpeg)
+
+> **Placa Alarmando**
 ![Placa Conectada com buzzer ligado](./kilowatch/public/buzzer_ligado.jpeg)
+
+> **Placa Enviando Informações**
 ![Placa enviando informação](./kilowatch/public/conectada.jpeg)
+
 ---
 
 ## 🔀 4. Fluxograma do Sistema
