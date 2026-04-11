@@ -2,7 +2,7 @@
 
 ![Capa do Projeto](./kilowatch/public/grafico.png)
 
-> **Projeto Final - Residência Tecnológica EmbarcaTech**
+> **Projeto Final - EmbarcaTech**
 > **Autor:** Gustavo Matos Costa (Graduando em Administração de Empresas - UECE | Técnico em Eletrotécnica)
 
 O **KiloWatch** é uma Prova de Conceito (PoC) de um medidor de energia inteligente. Ele processa simulações de anomalias elétricas na borda e exibe o consumo e os custos operacionais em tempo real por meio de um servidor conectado. Todo o hardware é validado e operado fisicamente na plataforma **BitDogLab** (Raspberry Pi Pico W).
