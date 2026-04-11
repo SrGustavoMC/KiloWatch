@@ -1,6 +1,6 @@
 # ⚡ KiloWatch: Sistema IoT de Telemetria Elétrica
 
-![Capa do Projeto](public/grafico.png)
+![Capa do Projeto](./kilowatch/public/grafico.png)
 
 > **Projeto Final - Residência Tecnológica EmbarcaTech**
 > **Autor:** Gustavo Matos Costa (Graduando em Administração de Empresas - UECE | Técnico em Eletrotécnica)
@@ -73,9 +73,9 @@ Caso deseje rodar a interface de telemetria localmente em vez de usar a versão 
 6. Aperte o botão B para desligar o buzzer.
 7. No display ao apertar o botão A, o display vai mudar e mostrar o IP, ao qual ela estaria tentando se conectar. Caso queira conectá-la localmente.
 
-![Placa desconectada](public/desconectada.jpeg)
-![Placa Conectada com buzzer ligado](public/buzzer_ligado.jpeg)
-![Placa enviando informação](public/conectada.jpeg)
+![Placa desconectada](./kilowatch/public/desconectada.jpeg)
+![Placa Conectada com buzzer ligado](./kilowatch/public/buzzer_ligado.jpeg)
+![Placa enviando informação](./kilowatch/public/conectada.jpeg)
 ---
 
 ## 🔀 4. Fluxograma do Sistema
