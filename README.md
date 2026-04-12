@@ -154,4 +154,4 @@ Em conformidade com as diretrizes do edital EmbarcaTech, declaro o uso de Inteli
 
 Registro prático do ciclo de comunicação ponta a ponta.
 
-▶️ **[Assistir Vídeo Demonstrativo no YouTube](COLOQUE_SEU_LINK_AQUI)**
+▶️ **[Assistir Vídeo Demonstrativo no YouTube]([COLOQUE_SEU_LINK_AQUI](https://www.youtube.com/watch?v=ecYvaDUKU0U))**
